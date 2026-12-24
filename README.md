@@ -16,6 +16,9 @@
 
 ```text
 index.html                        唯一入口（含全部逻辑与样式）
+README.md                         本文档
+LICENSE                           MIT 许可证
+.gitignore                        忽略本地杂项
 万花筒网页-Claude-Code说明.md      实现说明
 ```
 
@@ -213,9 +216,11 @@ python3 -m http.server 8080
 ## 文件结构
 
 ```
-kaleidoscope/
-├── index.html          # 完整应用（单文件）
-└── README.md           # 本文档
+index.html                          # 完整应用（单文件）
+README.md                           # 本文档
+LICENSE                             # MIT 许可证
+.gitignore                          # 忽略本地配置与系统杂项
+万花筒网页-Claude-Code说明.md        # 实现说明
 ```
 
 ---
