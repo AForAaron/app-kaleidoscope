@@ -38,8 +38,6 @@ open index.html
 
 页面含 iOS「添加到主屏幕」相关 meta（`apple-mobile-web-app-capable` 等），没有 Web App Manifest，也没有 Service Worker，因此不是完整 PWA。
 
-<!-- readme-skeleton: 顶部为统一骨架，其下为原文，未删减 -->
-
 ---
 
 
